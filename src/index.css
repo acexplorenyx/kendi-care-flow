@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Kendi Brand Colors */
+    --old-rose: 18 31% 70%;
+    --gold: 45 65% 53%;
+    --soft-pink: 0 63% 90%;
+    --accent-gray: 0 0% 93%;
+    --rose-darker: 18 31% 55%;
+    --rose-light: 18 31% 85%;
+    
+    /* Semantic tokens */
+    --background: 0 0% 100%;
+    --foreground: 18 31% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 18 31% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 18 31% 25%;
+
+    --primary: 18 31% 70%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 63% 90%;
+    --secondary-foreground: 18 31% 25%;
+
+    --muted: 0 0% 93%;
+    --muted-foreground: 18 31% 45%;
+
+    --accent: 45 65% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 93%;
+    --ring: 18 31% 70%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 18 31% 25%;
+    --sidebar-primary: 18 31% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 63% 95%;
+    --sidebar-accent-foreground: 18 31% 25%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 45 65% 53%;
+    
+    /* Gradients */
+    --gradient-rose: linear-gradient(135deg, hsl(18 31% 70%) 0%, hsl(0 63% 90%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(45 65% 53%) 0%, hsl(45 65% 63%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(18 31% 85%) 0%, hsl(0 63% 95%) 50%, hsl(0 0% 100%) 100%);
+    
+    /* Shadows */
+    --shadow-elegant: 0 4px 20px -4px hsl(18 31% 70% / 0.15);
+    --shadow-gold: 0 4px 16px -2px hsl(45 65% 53% / 0.2);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 18 31% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 18 31% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 18 31% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 18 31% 70%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 18 31% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 18 31% 15%;
+    --muted-foreground: 18 31% 65%;
+
+    --accent: 45 65% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 18 31% 20%;
+    --input: 18 31% 15%;
+    --ring: 18 31% 70%;
+    
+    --sidebar-background: 18 31% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 18 31% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 18 31% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 18 31% 20%;
+    --sidebar-ring: 45 65% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+
+  button {
+    @apply transition-all duration-300;
+  }
+
+  a {
+    @apply transition-colors duration-300;
+  }
+}
